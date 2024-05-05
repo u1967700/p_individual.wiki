@@ -1,1 +1,1 @@
-aaa
+Per tal d'implementar el mode infinit, he fet que tornir a carregar la pagina en comptes de enviar-te al menu principal de nou, per tal de que guardés el nombre de vegades que t'havies passat la pantalla he anat modificant la variable localStorage.
